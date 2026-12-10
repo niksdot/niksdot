@@ -1,7 +1,7 @@
 {
- "key": "80a7d854",
+ "key": "102de6ba",
  "stars": 4,
- "contributions": 191,
+ "contributions": 197,
  "repos": 13,
  "followers": 1,
  "languages": [
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   5499
+   6298
   ],
   [
    "JavaScript",
@@ -124,23 +124,37 @@
    {
     "c": 19,
     "day": 9,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 10,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 5
  },
- "pins": [],
+ "pins": [
+  {
+   "name": "monitor",
+   "url": "https://github.com/niksdot/monitor",
+   "text": "A local Windows 10/11 monitoring dashboard built with Python and Flask.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  }
+ ],
  "all": [
   {
    "name": "monitor",
    "url": "https://github.com/niksdot/monitor",
-   "text": "",
+   "text": "A local Windows 10/11 monitoring dashboard built with Python and Flask.",
    "fork": false,
    "stars": 1,
    "language": "Python",
